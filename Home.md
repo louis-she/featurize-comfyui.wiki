@@ -1,1 +1,1 @@
-Welcome to the featurize-comfyui wiki!
+点击右侧目录来进入响应的主题。
