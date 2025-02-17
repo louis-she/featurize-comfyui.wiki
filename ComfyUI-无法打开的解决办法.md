@@ -2,7 +2,7 @@
 
 1. 云盘满了会导致无法打开 ComfyUI，因此检查云盘是否已满，检查办法是点击右下角的监控，或者打开终端，输入 `df -h | grep work | awk '{print $5}'` 并回车，会输出云盘的使用率。如果云盘满了，可在主页点击头像扩展云盘。成功扩容磁盘后，刷新页面再试。
 
-2. 在终端中输入 `echo '{}' /home/featurize/work/app/comfyui/ComfyUI/user/default/comfy.settings.json`，然后刷新页面。
+2. 在终端中输入 `echo '{}' > /home/featurize/work/app/comfyui/ComfyUI/user/default/comfy.settings.json`，然后刷新页面。
 
 3. 尝试重新打开 ComfyUI，可以通过右键点击底部的 ComfyUI 图标，然后点击「关闭应用」，再点 ComfyUI 图标就能完成重启 ComfyUI 的操作。
 
